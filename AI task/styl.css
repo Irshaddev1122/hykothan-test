@@ -1,0 +1,451 @@
+---
+
+/* ### 2. `style.css` (Simple Classes ke Saath) */
+
+/* ```css */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f8faff;
+  padding: 10px;
+  color: #1f2d7a;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px 25px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #ffffff;
+}
+
+.link {
+  margin-right: 15px;
+  font-size: 16px;
+  color: #1f2d7a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+h1 {
+  color: #1f2d7a;
+}
+
+/* HERO SECTION */
+.home-section {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px 60px;
+  align-items: center;
+  gap: 60px;
+}
+
+.img1 {
+  flex: 1;
+  min-width: 300px;
+}
+
+.imag1 {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 0 0 0 150px;
+  background-color: #ddd;
+}
+
+.home-box {
+  flex: 1;
+  min-width: 300px;
+}
+
+.home-box h1 {
+  font-size: 46px;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.home-text {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.home-btns {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.btn-dark {
+  background-color: #1f2d7a;
+  color: white;
+  text-decoration: none;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-light {
+  background-color: #6ea8dc;
+  color: white;
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.price-box small {
+  display: block;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.price-box h2 {
+  font-size: 40px;
+  color: #4fd1a5;
+}
+
+/* WE HANDLE EVERYTHING */
+.secton {
+  padding: 20px 60px;
+  max-width: 650px;
+}
+
+.secton p {
+  color: #555;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.pak1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 20px 60px;
+}
+
+.item {
+  flex: 1;
+  min-width: 250px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.item img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.aa {
+  font-size: 22px;
+  color: #1f2d7a;
+  margin-bottom: 8px;
+}
+
+.pp {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* SELL / BUY CARDS */
+.gg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 30px 60px;
+}
+
+.card {
+  flex: 1;
+  min-width: 280px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.head h1 {
+  font-size: 20px;
+}
+
+.btn {
+  width: 40px;
+  height: 40px;
+  background: #4a90d9;
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* ABOUT SECTION */
+.irs {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 50px;
+  padding: 40px 60px;
+}
+
+.about-img {
+  width: 100%;
+  max-width: 520px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 0 100px 0 100px;
+  background-color: #ddd;
+}
+
+.khan {
+  flex: 1;
+  min-width: 300px;
+}
+
+.pk {
+  line-height: 1.7;
+  color: #555;
+  margin: 15px 0 25px;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+}
+
+/* PROPERTIES */
+.title-box {
+  padding: 30px 60px 10px;
+  max-width: 650px;
+}
+
+.title-box p {
+  color: #555;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+  padding: 30px 60px;
+}
+
+.row.reverse {
+  flex-direction: row-reverse;
+}
+
+.pic-box {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+}
+
+.pic-box img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: #ddd;
+}
+
+.tag {
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  background-color: #56c596;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 7px 16px;
+}
+
+.info-box {
+  flex: 1;
+  min-width: 300px;
+}
+
+.loc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.info-box h2 {
+  font-size: 28px;
+  color: #4fd1a5;
+  margin: 8px 0 16px;
+}
+
+.mini-boxes {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.mini {
+  background-color: #dbeafe;
+  width: 95px;
+  padding: 12px 6px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.desc {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.btns {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-share {
+  background-color: #60a5fa;
+  color: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SERVICES */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 40px 60px;
+}
+
+.s-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.s-card p {
+  color: #555;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.green-text {
+  color: #4fd1a5;
+  margin: 10px 0;
+}
+
+/* NEWS */
+.news-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 20px 60px 40px;
+}
+
+.news-card {
+  flex: 1;
+  min-width: 280px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.news-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: #ddd;
+}
+
+.news-body {
+  padding: 20px;
+}
+
+.news-body p {
+  color: #555;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+/* CONTACT */
+.contact-box {
+  max-width: 750px;
+  margin: 40px auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.contact-info {
+  margin-top: 25px;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: white;
+  margin-top: 30px;
+  border-top: 1px solid #eee;
+}
